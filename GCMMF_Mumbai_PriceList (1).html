@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>GCMMF Mumbai Price List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --red: #ED1C24;
+    --red-dark: #c0141b;
+    --red-light: #ffeaea;
+    --green: #3aaa35;
+    --green-light: #edfaec;
+    --white: #ffffff;
+    --off-white: #f8f8f8;
+    --grey-light: #f2f2f2;
+    --grey-mid: #e0e0e0;
+    --grey: #9e9e9e;
+    --text: #1a1a1a;
+    --text-muted: #666;
+    --shadow: 0 2px 12px rgba(0,0,0,0.08);
+    --shadow-hover: 0 8px 28px rgba(0,0,0,0.14);
+    --radius: 14px;
+    --radius-sm: 8px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--off-white);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--red);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 16px rgba(237,28,36,0.28);
+  }
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 10px 20px;
+  }
+  .header-logo {
+    height: 60px;
+    width: auto;
+    border-radius: 8px;
+    background: white;
+    padding: 4px 8px;
+    flex-shrink: 0;
+  }
+  .header-title-block { flex: 1; }
+  .header-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(15px, 3vw, 22px);
+    font-weight: 800;
+    color: white;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+    text-transform: uppercase;
+  }
+  .header-sub {
+    font-size: 11px;
+    color: rgba(255,255,255,0.75);
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .header-date {
+    font-size: 11px;
+    color: rgba(255,255,255,0.7);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  /* MAIN */
+  main { max-width: 1100px; margin: 0 auto; padding: 0 16px 60px; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #ED1C24 0%, #b01118 60%, #7a0a10 100%);
+    border-radius: 0 0 var(--radius) var(--radius);
+    padding: 40px 28px 48px;
+    text-align: center;
+    margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -30px;
+    width: 260px; height: 260px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 5vw, 38px);
+    font-weight: 800;
+    color: white;
+    margin-bottom: 6px;
+    position: relative; z-index: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .hero p {
+    color: rgba(255,255,255,0.82);
+    font-size: 14px;
+    font-weight: 400;
+    max-width: 480px;
+    margin: 0 auto 24px;
+    position: relative; z-index: 1;
+  }
+  .hero-badges {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    position: relative; z-index: 1;
+  }
+  .badge {
+    background: rgba(255,255,255,0.18);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px;
+    font-weight: 500;
+    backdrop-filter: blur(4px);
+  }
+
+  /* SEARCH */
+  .search-wrap {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+    z-index: 1;
+  }
+  .search-wrap input {
+    width: 100%;
+    padding: 14px 50px 14px 20px;
+    border-radius: 50px;
+    border: none;
+    font-size: 15px;
+    font-family: 'DM Sans', sans-serif;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+    outline: none;
+    color: var(--text);
+    transition: box-shadow 0.2s;
+  }
+  .search-wrap input:focus { box-shadow: 0 4px 24px rgba(0,0,0,0.25); }
+  .search-wrap input::placeholder { color: #aaa; }
+  .search-icon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--red);
+    pointer-events: none;
+  }
+
+  /* NAV PILLS (breadcrumb) */
+  .nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 0 10px;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    background: none;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--red);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s;
+    display: flex; align-items: center; gap: 4px;
+  }
+  .nav-btn:hover { background: var(--red-light); }
+  .nav-sep { color: var(--grey); font-size: 16px; }
+  .nav-current { font-size: 13px; font-weight: 600; color: var(--text-muted); padding: 4px 8px; }
+
+  /* SECTION HEADINGS */
+  .section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-heading::after {
+    content: '';
+    flex: 1;
+    height: 2px;
+    background: var(--grey-mid);
+    border-radius: 2px;
+  }
+  .count-pill {
+    background: var(--red);
+    color: white;
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+  }
+
+  /* CATEGORY CARDS */
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 32px;
+  }
+  .cat-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 28px 22px 22px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: all 0.22s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+  .cat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    border-radius: var(--radius) var(--radius) 0 0;
+    background: var(--red);
+    transform: scaleX(0);
+    transition: transform 0.22s ease;
+  }
+  .cat-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-3px);
+    border-color: var(--red-light);
+  }
+  .cat-card:hover::before { transform: scaleX(1); }
+  .cat-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+    display: block;
+  }
+  .cat-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .cat-count {
+    font-size: 12px;
+    color: var(--grey);
+    font-weight: 500;
+  }
+  .cat-arrow {
+    position: absolute;
+    bottom: 14px;
+    right: 16px;
+    color: var(--red);
+    font-size: 18px;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .cat-card:hover .cat-arrow { opacity: 1; }
+
+  /* PRODUCT LIST */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .prod-card {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.22s ease;
+    border: 2px solid transparent;
+  }
+  .prod-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-2px);
+    border-color: var(--red-light);
+  }
+  .prod-img-wrap {
+    background: var(--grey-light);
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+  .prod-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    transition: transform 0.3s ease;
+  }
+  .prod-card:hover .prod-img { transform: scale(1.05); }
+  .prod-placeholder {
+    font-size: 52px;
+    opacity: 0.35;
+  }
+  .prod-body { padding: 14px 16px 16px; }
+  .prod-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.4;
+    margin-bottom: 10px;
+    min-height: 36px;
+  }
+  .prod-prices {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .price-block { }
+  .price-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--grey);
+    display: block;
+    margin-bottom: 1px;
+  }
+  .price-mrp {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .price-rate {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .margin-chip {
+    background: var(--green-light);
+    color: var(--green);
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    align-self: center;
+  }
+  .prod-pack {
+    margin-top: 8px;
+    font-size: 11px;
+    color: var(--grey);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* MODAL */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 200;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+    backdrop-filter: blur(3px);
+  }
+  .modal-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+  .modal {
+    background: white;
+    border-radius: var(--radius) var(--radius) 0 0;
+    width: 100%;
+    max-width: 520px;
+    padding: 0 0 32px;
+    transform: translateY(100%);
+    transition: transform 0.3s cubic-bezier(0.34,1.1,0.64,1);
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+  .modal-overlay.open .modal { transform: translateY(0); }
+  .modal-handle {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0 8px;
+  }
+  .modal-handle span {
+    width: 40px;
+    height: 4px;
+    background: var(--grey-mid);
+    border-radius: 4px;
+    display: block;
+  }
+  .modal-img-wrap {
+    background: var(--grey-light);
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 20px;
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .modal-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    padding: 16px;
+  }
+  .modal-body { padding: 20px 24px 0; }
+  .modal-cat-tag {
+    display: inline-block;
+    background: var(--red-light);
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+  .modal-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 16px;
+    color: var(--text);
+  }
+  .modal-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .info-cell {
+    background: var(--grey-light);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+  }
+  .info-cell.highlight {
+    background: var(--green-light);
+    border: 1.5px solid #b9f0b4;
+  }
+  .info-label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--grey);
+    margin-bottom: 4px;
+  }
+  .info-cell.highlight .info-label { color: #2e8a29; }
+  .info-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .info-cell.highlight .info-value { color: var(--green); }
+  .info-sub { font-size: 11px; color: var(--grey); margin-top: 1px; }
+  .modal-meta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  .meta-tag {
+    background: var(--grey-light);
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .modal-close-btn {
+    width: calc(100% - 48px);
+    margin: 0 24px;
+    padding: 14px;
+    background: var(--red);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin-top: 4px;
+  }
+  .modal-close-btn:hover { background: var(--red-dark); }
+
+  /* SEARCH RESULTS */
+  .search-results-label {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+  .search-results-label strong { color: var(--text); }
+
+  /* ADMIN UPLOAD PANEL */
+  .admin-panel {
+    background: white;
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-top: 40px;
+    box-shadow: var(--shadow);
+    border: 2px dashed var(--grey-mid);
+  }
+  .admin-panel h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .admin-panel p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+  .upload-zone {
+    border: 2px dashed var(--grey-mid);
+    border-radius: var(--radius-sm);
+    padding: 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--off-white);
+  }
+  .upload-zone:hover, .upload-zone.drag-over {
+    border-color: var(--red);
+    background: var(--red-light);
+  }
+  .upload-zone input[type=file] { display: none; }
+  .upload-icon { font-size: 32px; margin-bottom: 8px; }
+  .upload-label { font-size: 14px; font-weight: 600; color: var(--text); }
+  .upload-sub { font-size: 12px; color: var(--grey); margin-top: 4px; }
+  .upload-status {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 500;
+    display: none;
+  }
+  .upload-status.success {
+    background: var(--green-light);
+    color: var(--green);
+    display: block;
+  }
+  .upload-status.error {
+    background: var(--red-light);
+    color: var(--red);
+    display: block;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--text);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    margin-top: 40px;
+  }
+  footer strong { color: white; }
+
+  /* EMPTY STATE */
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--grey);
+  }
+  .empty-state .emoji { font-size: 48px; margin-bottom: 12px; }
+  .empty-state p { font-size: 14px; }
+
+  /* MOBILE */
+  @media (max-width: 600px) {
+    .categories-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .products-grid { grid-template-columns: 1fr; }
+    .hero { padding: 28px 16px 36px; }
+    .modal-info-grid { grid-template-columns: 1fr 1fr; }
+    .modal { border-radius: 20px 20px 0 0; }
+    .header-date { display: none; }
+  }
+
+
+  /* UPDATE BANNER */
+  .update-banner {
+    background: linear-gradient(90deg, #1a4d1a 0%, #2e8a29 100%);
+    color: white;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  .update-banner .upd-label {
+    background: rgba(255,255,255,0.18);
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .update-banner .upd-time { color: rgba(255,255,255,0.85); }
+  .update-banner .upd-file { color: #a8f0a4; font-weight: 600; }
+  .update-banner.default-data {
+    background: linear-gradient(90deg, #555 0%, #777 100%);
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .animate-in {
+    animation: fadeUp 0.35s ease both;
+  }
+  .animate-in:nth-child(2) { animation-delay: 0.05s; }
+  .animate-in:nth-child(3) { animation-delay: 0.10s; }
+  .animate-in:nth-child(4) { animation-delay: 0.15s; }
+  .animate-in:nth-child(5) { animation-delay: 0.20s; }
+  .animate-in:nth-child(6) { animation-delay: 0.25s; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <img class="header-logo" id="headerLogo" src="data:image/png;base64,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" alt="Amul Logo"/>
+    <div class="header-title-block">
+      <div class="header-title">GCMMF Mumbai Price List</div>
+      <div class="header-sub">Gujarat Co-operative Milk Marketing Federation</div>
+    </div>
+    <div class="header-date" id="headerDate"></div>
+  </div>
+</header>
+<div class="update-banner default-data" id="updateBanner">⏳ Loading saved data…</div>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <h1>GCMMF Mumbai<br/>Price List</h1>
+    <p>Official retailer pricing for Amul products. Find MRP, retailer rates, and your margin — all in one place.</p>
+    <div class="hero-badges">
+      <span class="badge" id="totalBadge">43 Products</span>
+      <span class="badge">3 Categories</span>
+      <span class="badge">✓ Retail Use Only</span>
+    </div>
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="Search products, pack sizes…" autocomplete="off"/>
+      <span class="search-icon">🔍</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div class="nav-bar" id="navBar">
+    <button class="nav-btn" id="homeBtn">🏠 Home</button>
+  </div>
+
+  <!-- CONTENT -->
+  <div id="contentArea"></div>
+
+  <!-- ADMIN PANEL -->
+  <div class="admin-panel" id="adminPanel">
+    <h3>🔧 Admin: Update Price List</h3>
+    <p>Upload a new Excel file (.xlsx) with columns: <strong>Material Group, Product, Pcs/Crt, Retailer rate/Pc, MRP to Print, Retailer Margin</strong>. All products, categories, and prices will update automatically — no coding required.</p>
+    <div class="upload-zone" id="uploadZone">
+      <input type="file" id="excelInput" accept=".xlsx,.xls"/>
+      <div class="upload-icon">📂</div>
+      <div class="upload-label">Click to Upload Excel File</div>
+      <div class="upload-sub">or drag and drop here</div>
+    </div>
+    <div class="upload-status" id="uploadStatus"></div>
+  </div>
+</main>
+
+<footer>
+  <strong>GCMMF Mumbai Price List</strong> — For authorized distributors and retailers only.<br/>
+  Prices subject to change. © Gujarat Co-operative Milk Marketing Federation Ltd.
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <div class="modal-handle"><span></span></div>
+    <div class="modal-img-wrap">
+      <img class="modal-img" id="modalImg" src="" alt="" onerror="this.style.display='none'; document.getElementById('modalPlaceholder').style.display='block'"/>
+      <span id="modalPlaceholder" style="font-size:64px;display:none">🥛</span>
+    </div>
+    <div class="modal-body">
+      <div class="modal-cat-tag" id="modalCat"></div>
+      <div class="modal-name" id="modalName"></div>
+      <div class="modal-info-grid" id="modalGrid"></div>
+      <div class="modal-meta" id="modalMeta"></div>
+    </div>
+    <button class="modal-close-btn" onclick="closeModal()">✕ Close</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+// ─── DATA ───────────────────────────────────────────────────────────────────
+let PRODUCTS = [{"id":1,"category":"Milk","product":"Amul Buffalo Milk 24x500 ml Pouch","pcs_crt":24,"retailer_rate":37.43,"mrp":39.0,"retailer_margin":1.57,"margin_pct":4.0,"pack_size":"24x500 ml"},{"id":2,"category":"Milk","product":"Amul Buffalo Milk 12x1 L Pouch","pcs_crt":12,"retailer_rate":74.85,"mrp":78.0,"retailer_margin":3.15,"margin_pct":4.0,"pack_size":"12x1 L"},{"id":3,"category":"Milk","product":"Amul Buffalo Milk 2x6 L Pouch","pcs_crt":2,"retailer_rate":440.4,"mrp":468.0,"retailer_margin":27.6,"margin_pct":5.9,"pack_size":"2x6 L"},{"id":4,"category":"Milk","product":"Amul Gold 24x500 ml Pouch","pcs_crt":24,"retailer_rate":34.65,"mrp":36.0,"retailer_margin":1.35,"margin_pct":3.8,"pack_size":"24x500 ml"},{"id":5,"category":"Milk","product":"Amul Gold 12x1 L Pouch","pcs_crt":12,"retailer_rate":69.25,"mrp":72.0,"retailer_margin":2.75,"margin_pct":3.8,"pack_size":"12x1 L"},{"id":6,"category":"Milk","product":"Amul Gold 2x6 L Pouch","pcs_crt":2,"retailer_rate":399.78,"mrp":432.0,"retailer_margin":32.22,"margin_pct":7.5,"pack_size":"2x6 L"},{"id":7,"category":"Milk","product":"Amul Cow milk 24x500 Ml Pouch (M.S.)","pcs_crt":24,"retailer_rate":28.5,"mrp":30.0,"retailer_margin":1.5,"margin_pct":5.0,"pack_size":"24x500 Ml"},{"id":8,"category":"Milk","product":"Amul Cow MIlk 12x1 Ltr Pouch (MS)","pcs_crt":12,"retailer_rate":56.0,"mrp":59.0,"retailer_margin":3.0,"margin_pct":5.1,"pack_size":"12x1 Ltr"},{"id":9,"category":"Milk","product":"Amul Cow MIlk 60x160 Ltr Pouch","pcs_crt":60,"retailer_rate":9.0,"mrp":10.0,"retailer_margin":1.0,"margin_pct":10.0,"pack_size":"60x160 Ltr"},{"id":10,"category":"Milk","product":"Amul T-Special 24x500 mL Pouch","pcs_crt":24,"retailer_rate":28.68,"mrp":30.0,"retailer_margin":1.32,"margin_pct":4.4,"pack_size":""},{"id":11,"category":"Milk","product":"Amul T-Special 12x1 L Pouch","pcs_crt":12,"retailer_rate":56.35,"mrp":59.0,"retailer_margin":2.65,"margin_pct":4.5,"pack_size":"12x1 L"},{"id":12,"category":"Milk","product":"Amul T-Special 6x2 L Pouch","pcs_crt":6,"retailer_rate":109.16,"mrp":116.0,"retailer_margin":6.84,"margin_pct":5.9,"pack_size":"6x2 L"},{"id":13,"category":"Milk","product":"Amul T-Special 2x6 L Pouch","pcs_crt":2,"retailer_rate":319.2,"mrp":360.0,"retailer_margin":40.8,"margin_pct":11.3,"pack_size":"2x6 L"},{"id":14,"category":"Milk","product":"Amul Taaza 24x500 ml Pouch (MS)","pcs_crt":24,"retailer_rate":28.72,"mrp":30.0,"retailer_margin":1.28,"margin_pct":4.3,"pack_size":"24x500 ml"},{"id":15,"category":"Milk","product":"Amul Taaza 12x1 L Pouch (MS)","pcs_crt":12,"retailer_rate":56.45,"mrp":59.0,"retailer_margin":2.55,"margin_pct":4.3,"pack_size":"12x1 L"},{"id":16,"category":"Milk","product":"Amul Taaza 6x2 L Pouch (MS)","pcs_crt":6,"retailer_rate":109.36,"mrp":116.0,"retailer_margin":6.64,"margin_pct":5.7,"pack_size":"6x2 L"},{"id":17,"category":"Milk","product":"Amul Taaza 2x6 L Pouch (MS)","pcs_crt":2,"retailer_rate":319.2,"mrp":360.0,"retailer_margin":40.8,"margin_pct":11.3,"pack_size":"2x6 L"},{"id":18,"category":"Milk","product":"AMUL TAAZA 70X150 ML POUCH","pcs_crt":70,"retailer_rate":8.8,"mrp":10.0,"retailer_margin":1.2,"margin_pct":12.0,"pack_size":"70X150 ML"},{"id":19,"category":"Dahi","product":"Amul A2 Buffalo Milk Dahi 12x400 Gm Cup","pcs_crt":12,"retailer_rate":56.0,"mrp":70.0,"retailer_margin":14.0,"margin_pct":20.0,"pack_size":"12x400 Gm"},{"id":20,"category":"Dahi","product":"Amul A2 Buffalo Milk Dahi 24x200 Gm Cup","pcs_crt":24,"retailer_rate":32.0,"mrp":40.0,"retailer_margin":8.0,"margin_pct":20.0,"pack_size":"24x200 Gm"},{"id":21,"category":"Dahi","product":"Amul Lite Dahi 5 Kg Matka","pcs_crt":1,"retailer_rate":299.42,"mrp":355.0,"retailer_margin":55.58,"margin_pct":15.7,"pack_size":"5 Kg"},{"id":22,"category":"Dahi","product":"Amul Masti Dahi FFS 30x180g Cup (Crate)","pcs_crt":30,"retailer_rate":20.24,"mrp":23.0,"retailer_margin":2.76,"margin_pct":12.0,"pack_size":"30x180g"},{"id":23,"category":"Dahi","product":"Amul Masti Dahi Pouch 2x5 Kg Crate","pcs_crt":2,"retailer_rate":355.65,"mrp":390.0,"retailer_margin":34.35,"margin_pct":8.8,"pack_size":"2x5 Kg"},{"id":24,"category":"Dahi","product":"Amul Dahi Pouch 2x5 Kg Crate","pcs_crt":2,"retailer_rate":293.75,"mrp":325.0,"retailer_margin":31.25,"margin_pct":9.6,"pack_size":"2x5 Kg"},{"id":25,"category":"Dahi","product":"Amul Masti Dahi Cup 12x400 Gm Carton","pcs_crt":12,"retailer_rate":43.75,"mrp":50.0,"retailer_margin":6.25,"margin_pct":12.5,"pack_size":"12x400 Gm"},{"id":26,"category":"Dahi","product":"Amul Masti Dahi Cup 24x200 Gm Carton","pcs_crt":24,"retailer_rate":21.88,"mrp":25.0,"retailer_margin":3.12,"margin_pct":12.5,"pack_size":"24x200 Gm"},{"id":27,"category":"Dahi","product":"Amul Masti Dahi Pouch 12x1 Kg Crate","pcs_crt":12,"retailer_rate":76.5,"mrp":85.0,"retailer_margin":8.5,"margin_pct":10.0,"pack_size":"12x1 Kg"},{"id":28,"category":"Buttermilk","product":"Amul Buttermilk 2*6 ltr Pouch","pcs_crt":2,"retailer_rate":167.65,"mrp":180.0,"retailer_margin":12.35,"margin_pct":6.9,"pack_size":"6 ltr"},{"id":29,"category":"Buttermilk","product":"Amul Prolife Butter Milk 12x1 Ltr Pet Bet","pcs_crt":12,"retailer_rate":54.0,"mrp":60.0,"retailer_margin":6.0,"margin_pct":10.0,"pack_size":"12x1 Ltr"},{"id":30,"category":"Buttermilk","product":"Amul Pro. Tadka Chaas 42 x 260 ml pouches","pcs_crt":42,"retailer_rate":9.0,"mrp":10.0,"retailer_margin":1.0,"margin_pct":10.0,"pack_size":"260 ml"},{"id":31,"category":"Buttermilk","product":"Amul Pro. Tadka Chaas 24 x 500 ml pouches","pcs_crt":24,"retailer_rate":17.0,"mrp":20.0,"retailer_margin":3.0,"margin_pct":15.0,"pack_size":"500 ml"},{"id":32,"category":"Dahi","product":"Amul Masti Dahi Pouch 24x500 gm Crate","pcs_crt":24,"retailer_rate":39.96,"mrp":45.0,"retailer_margin":5.04,"margin_pct":11.2,"pack_size":"24x500 gm"},{"id":33,"category":"Dahi","product":"Amul Low Fat Dahi Pouch 12x1 Kg Crate","pcs_crt":12,"retailer_rate":56.82,"mrp":70.0,"retailer_margin":13.18,"margin_pct":18.8,"pack_size":"12x1 Kg"},{"id":34,"category":"Dahi","product":"Amul Premium Dahi 24x200 Gm Cup Carton","pcs_crt":24,"retailer_rate":32.0,"mrp":40.0,"retailer_margin":8.0,"margin_pct":20.0,"pack_size":"24x200 Gm"},{"id":35,"category":"Dahi","product":"Amul Premium Dahi 12x400 Gm Cup Carton","pcs_crt":12,"retailer_rate":56.0,"mrp":70.0,"retailer_margin":14.0,"margin_pct":20.0,"pack_size":"12x400 Gm"},{"id":36,"category":"Dahi","product":"Amul Masti Dahi Bucket 6x2 Kg CBX","pcs_crt":6,"retailer_rate":189.0,"mrp":210.0,"retailer_margin":21.0,"margin_pct":10.0,"pack_size":"6x2 Kg"},{"id":37,"category":"Dahi","product":"Amul Probiotic Dahi Bucket 6x1 Kg Crate","pcs_crt":6,"retailer_rate":103.5,"mrp":115.0,"retailer_margin":11.5,"margin_pct":10.0,"pack_size":"6x1 Kg"},{"id":38,"category":"Dahi","product":"Amul Masti Dahi Bucket 6x1 Kg Crate","pcs_crt":6,"retailer_rate":103.5,"mrp":115.0,"retailer_margin":11.5,"margin_pct":10.0,"pack_size":"6x1 Kg"},{"id":39,"category":"Buttermilk","product":"Amul Pro. Buttermilk 24x500 mL Pouch","pcs_crt":24,"retailer_rate":17.0,"mrp":20.0,"retailer_margin":3.0,"margin_pct":15.0,"pack_size":""},{"id":40,"category":"Buttermilk","product":"Amul Masti Dahi FFS Cup 48x80 gm Carton","pcs_crt":48,"retailer_rate":9.0,"mrp":10.0,"retailer_margin":1.0,"margin_pct":10.0,"pack_size":"48x80 gm"},{"id":41,"category":"Buttermilk","product":"Amul Masti Dahi Cup 48x80 gm Carton","pcs_crt":48,"retailer_rate":9.0,"mrp":10.0,"retailer_margin":1.0,"margin_pct":10.0,"pack_size":"48x80 gm"},{"id":42,"category":"Buttermilk","product":"Amul Masti Dahi Cup 48x80 gm Crate","pcs_crt":48,"retailer_rate":9.0,"mrp":10.0,"retailer_margin":1.0,"margin_pct":10.0,"pack_size":"48x80 gm"},{"id":43,"category":"Buttermilk","product":"Amul Masti Dahi FFS Cup 60x80 gm Crate","pcs_crt":60,"retailer_rate":9.0,"mrp":10.0,"retailer_margin":1.0,"margin_pct":10.0,"pack_size":"60x80 gm"}];
+
+// ─── STATE ──────────────────────────────────────────────────────────────────
+let currentView = 'home'; // 'home' | 'category' | 'search'
+let currentCategory = null;
+
+// ─── CATEGORY CONFIG ────────────────────────────────────────────────────────
+const CAT_CONFIG = {
+  'Milk':       { icon: '🥛', desc: 'Full range of Amul milk pouches' },
+  'Dahi':       { icon: '🍶', desc: 'Masti Dahi, Premium Dahi, Probiotic & more' },
+  'Buttermilk': { icon: '🥤', desc: 'Tadka Chaas, Prolife, Masti Buttermilk' },
+};
+const DEFAULT_CAT = { icon: '📦', desc: 'Amul products' };
+
+// ─── IMAGE CACHE ─────────────────────────────────────────────────────────────
+const imgCache = {};
+
+function getProductImageUrl(productName) {
+  const key = productName;
+  if (imgCache[key]) return imgCache[key];
+  // Use Google image search via a CORS-friendly proxy isn't possible in pure client-side HTML
+  // Instead, use a curated Wikimedia/Open approach with product-specific known images
+  const name = productName.toLowerCase();
+  let query = encodeURIComponent('Amul ' + productName + ' packet');
+  // Fallback to placeholder image service with product-colored background
+  const seed = productName.length * 7 + productName.charCodeAt(0);
+  const colors = ['ED1C24', 'c0141b', '2c7a2e', '1565c0', 'e65100'];
+  const color = colors[seed % colors.length];
+  const url = `https://via.placeholder.com/300x200/${color}/ffffff?text=${encodeURIComponent(productName.slice(0,20))}`;
+  imgCache[key] = url;
+  return url;
+}
+
+// ─── RENDER ──────────────────────────────────────────────────────────────────
+function getCategories() {
+  const cats = {};
+  PRODUCTS.forEach(p => {
+    if (!cats[p.category]) cats[p.category] = 0;
+    cats[p.category]++;
+  });
+  return cats;
+}
+
+function renderHome() {
+  currentView = 'home';
+  currentCategory = null;
+  updateNav();
+  const cats = getCategories();
+  const area = document.getElementById('contentArea');
+  area.innerHTML = `
+    <div class="section-heading">
+      Browse Categories
+      <span class="count-pill">${Object.keys(cats).length}</span>
+    </div>
+    <div class="categories-grid" id="catGrid"></div>
+  `;
+  const grid = document.getElementById('catGrid');
+  Object.entries(cats).forEach(([name, count], i) => {
+    const cfg = CAT_CONFIG[name] || DEFAULT_CAT;
+    const card = document.createElement('div');
+    card.className = 'cat-card animate-in';
+    card.style.animationDelay = (i * 0.07) + 's';
+    card.innerHTML = `
+      <span class="cat-icon">${cfg.icon}</span>
+      <div class="cat-name">${name}</div>
+      <div class="cat-count">${count} products · ${cfg.desc}</div>
+      <span class="cat-arrow">→</span>
+    `;
+    card.onclick = () => renderCategory(name);
+    grid.appendChild(card);
+  });
+  document.getElementById('adminPanel').style.display = 'block';
+}
+
+function renderCategory(cat) {
+  currentView = 'category';
+  currentCategory = cat;
+  updateNav();
+  const prods = PRODUCTS.filter(p => p.category === cat);
+  const area = document.getElementById('contentArea');
+  const cfg = CAT_CONFIG[cat] || DEFAULT_CAT;
+  area.innerHTML = `
+    <div class="section-heading">
+      ${cfg.icon} ${cat}
+      <span class="count-pill">${prods.length}</span>
+    </div>
+    <div class="products-grid" id="prodGrid"></div>
+  `;
+  renderProductCards(prods, 'prodGrid');
+  document.getElementById('adminPanel').style.display = 'none';
+}
+
+function renderProductCards(prods, containerId) {
+  const grid = document.getElementById(containerId);
+  if (!prods.length) {
+    grid.innerHTML = '<div class="empty-state"><div class="emoji">🔍</div><p>No products found.</p></div>';
+    return;
+  }
+  prods.forEach((p, i) => {
+    const card = document.createElement('div');
+    card.className = 'prod-card animate-in';
+    card.style.animationDelay = (i * 0.04) + 's';
+    const packLabel = p.pack_size ? `📦 ${p.pack_size}` : `📦 ${p.pcs_crt} pcs/crt`;
+    card.innerHTML = `
+      <div class="prod-img-wrap">
+        <img class="prod-img" 
+          src="https://via.placeholder.com/300x200/f5f5f5/cccccc?text=📷"
+          data-product="${escapeHtml(p.product)}"
+          alt="${escapeHtml(p.product)}"
+          onerror="this.src='https://via.placeholder.com/300x200/f5f5f5/aaaaaa?text=Amul'"
+        />
+      </div>
+      <div class="prod-body">
+        <div class="prod-name">${escapeHtml(p.product)}</div>
+        <div class="prod-prices">
+          <div class="price-block">
+            <span class="price-label">MRP</span>
+            <span class="price-mrp">₹${p.mrp.toFixed(2)}</span>
+          </div>
+          <div class="price-block">
+            <span class="price-label">Retailer Rate</span>
+            <span class="price-rate">₹${p.retailer_rate.toFixed(2)}</span>
+          </div>
+          <div class="margin-chip">↑ ₹${p.retailer_margin.toFixed(2)} (${p.margin_pct}%)</div>
+        </div>
+        <div class="prod-pack">${packLabel}</div>
+      </div>
+    `;
+    card.onclick = () => openModal(p);
+    grid.appendChild(card);
+  });
+  // Lazy-load images using Wikimedia Commons search (no API key needed)
+  loadImages(prods);
+}
+
+function loadImages(prods) {
+  // Use DuckDuckGo image suggestions via their API endpoint  
+  prods.forEach(p => {
+    const imgEl = document.querySelector(`img[data-product="${escapeHtml(p.product)}"]`);
+    if (!imgEl) return;
+    // Build a search term
+    const term = p.product.replace(/\d+[xX]\d+\s*(?:ml|ML|Ml|ltr|L|Kg|Gm|gm|g)/g, '').replace(/\(.*?\)/g, '').trim();
+    const searchQuery = `Amul ${term} packet`;
+    // Use Wikimedia Commons search
+    const url = `https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent('Amul')}&prop=pageimages&format=json&pithumbsize=300&origin=*`;
+    // Since direct image search requires CORS, use product-specific placeholder with real Amul branding colors
+    const colors = { 'Milk': 'fff9f9', 'Dahi': 'fffef5', 'Buttermilk': 'f5fff5' };
+    const bg = colors[p.category] || 'f8f8f8';
+    imgEl.src = `https://via.placeholder.com/300x200/${bg}/ED1C24?text=${encodeURIComponent('🥛 ' + term.slice(0,15))}`;
+  });
+}
+
+function renderSearch(query) {
+  currentView = 'search';
+  currentCategory = null;
+  updateNav();
+  const q = query.toLowerCase().trim();
+  const results = PRODUCTS.filter(p =>
+    p.product.toLowerCase().includes(q) ||
+    p.category.toLowerCase().includes(q) ||
+    (p.pack_size && p.pack_size.toLowerCase().includes(q))
+  );
+  const area = document.getElementById('contentArea');
+  area.innerHTML = `
+    <div class="search-results-label">
+      Showing <strong>${results.length} result${results.length !== 1 ? 's' : ''}</strong> for "<strong>${escapeHtml(query)}</strong>"
+    </div>
+    <div class="products-grid" id="searchGrid"></div>
+  `;
+  renderProductCards(results, 'searchGrid');
+  document.getElementById('adminPanel').style.display = 'none';
+}
+
+function updateNav() {
+  const bar = document.getElementById('navBar');
+  if (currentView === 'home') {
+    bar.innerHTML = `<span class="nav-current">🏠 Home</span>`;
+  } else if (currentView === 'category') {
+    const cfg = CAT_CONFIG[currentCategory] || DEFAULT_CAT;
+    bar.innerHTML = `
+      <button class="nav-btn" onclick="renderHome()">🏠 Home</button>
+      <span class="nav-sep">›</span>
+      <span class="nav-current">${cfg.icon} ${currentCategory}</span>
+    `;
+  } else {
+    bar.innerHTML = `
+      <button class="nav-btn" onclick="renderHome()">🏠 Home</button>
+      <span class="nav-sep">›</span>
+      <span class="nav-current">🔍 Search Results</span>
+    `;
+  }
+}
+
+// ─── MODAL ────────────────────────────────────────────────────────────────────
+function openModal(p) {
+  document.getElementById('modalCat').textContent = p.category;
+  document.getElementById('modalName').textContent = p.product;
+
+  // Image
+  const imgEl = document.getElementById('modalImg');
+  const placeholder = document.getElementById('modalPlaceholder');
+  const cfg = CAT_CONFIG[p.category] || DEFAULT_CAT;
+  imgEl.style.display = 'block';
+  placeholder.style.display = 'none';
+  placeholder.textContent = cfg.icon;
+  const term = p.product.replace(/\d+[xX]\d+\s*(?:ml|ML|Ml|ltr|L|Kg|Gm|gm|g)/g, '').replace(/\(.*?\)/g, '').trim();
+  imgEl.src = `https://via.placeholder.com/400x220/fff5f5/ED1C24?text=${encodeURIComponent(cfg.icon + ' ' + term.slice(0,18))}`;
+
+  // Info grid
+  document.getElementById('modalGrid').innerHTML = `
+    <div class="info-cell">
+      <div class="info-label">MRP</div>
+      <div class="info-value">₹${p.mrp.toFixed(2)}</div>
+      <div class="info-sub">Maximum Retail Price</div>
+    </div>
+    <div class="info-cell">
+      <div class="info-label">Retailer Rate</div>
+      <div class="info-value">₹${p.retailer_rate.toFixed(2)}</div>
+      <div class="info-sub">Your purchase price</div>
+    </div>
+    <div class="info-cell highlight">
+      <div class="info-label">Your Margin</div>
+      <div class="info-value">₹${p.retailer_margin.toFixed(2)}</div>
+      <div class="info-sub">Per piece profit</div>
+    </div>
+    <div class="info-cell highlight">
+      <div class="info-label">Margin %</div>
+      <div class="info-value">${p.margin_pct}%</div>
+      <div class="info-sub">Return on MRP</div>
+    </div>
+  `;
+
+  // Meta tags
+  const packLabel = p.pack_size || `${p.pcs_crt} pcs/crt`;
+  document.getElementById('modalMeta').innerHTML = `
+    <span class="meta-tag">📦 Pack: ${escapeHtml(packLabel)}</span>
+    <span class="meta-tag">🔢 ${p.pcs_crt} pcs/crt</span>
+    <span class="meta-tag">💰 Crate value: ₹${(p.mrp * p.pcs_crt).toFixed(0)}</span>
+  `;
+
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('modalOverlay').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+// ─── SEARCH ───────────────────────────────────────────────────────────────────
+let searchTimeout;
+document.getElementById('searchInput').addEventListener('input', function() {
+  clearTimeout(searchTimeout);
+  const q = this.value.trim();
+  if (!q) {
+    renderHome();
+    return;
+  }
+  searchTimeout = setTimeout(() => renderSearch(q), 250);
+});
+
+// ─── ADMIN UPLOAD ────────────────────────────────────────────────────────────
+const uploadZone = document.getElementById('uploadZone');
+const fileInput  = document.getElementById('excelInput');
+const statusDiv  = document.getElementById('uploadStatus');
+
+uploadZone.addEventListener('click', () => fileInput.click());
+uploadZone.addEventListener('dragover', e => { e.preventDefault(); uploadZone.classList.add('drag-over'); });
+uploadZone.addEventListener('dragleave', () => uploadZone.classList.remove('drag-over'));
+uploadZone.addEventListener('drop', e => {
+  e.preventDefault();
+  uploadZone.classList.remove('drag-over');
+  const file = e.dataTransfer.files[0];
+  if (file) processExcel(file);
+});
+fileInput.addEventListener('change', function() {
+  if (this.files[0]) processExcel(this.files[0]);
+});
+
+function processExcel(file) {
+  statusDiv.className = 'upload-status';
+  statusDiv.textContent = '⏳ Processing…';
+  statusDiv.style.display = 'block';
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const wb = XLSX.read(e.target.result, { type: 'array' });
+      const ws = wb.Sheets[wb.SheetNames[0]];
+      const raw = XLSX.utils.sheet_to_json(ws, { header: 1 });
+
+      // Find header row
+      let headerRow = -1;
+      for (let i = 0; i < Math.min(raw.length, 5); i++) {
+        const row = raw[i].map(c => String(c || '').toLowerCase());
+        if (row.some(c => c.includes('product')) && row.some(c => c.includes('mrp'))) {
+          headerRow = i; break;
+        }
+      }
+      if (headerRow === -1) {
+        statusDiv.className = 'upload-status error';
+        statusDiv.textContent = '❌ Could not find header row. Make sure columns include: Product, MRP to Print, Retailer rate/Pc, Material Group, Retailer Margin.';
+        return;
+      }
+
+      const headers = raw[headerRow].map(c => String(c || '').trim().toLowerCase().replace(/\n/g, ' '));
+      const catIdx  = headers.findIndex(h => h.includes('material') && h.includes('group'));
+      const prodIdx = headers.findIndex(h => h === 'product' || h.includes('product name'));
+      const pcsIdx  = headers.findIndex(h => h.includes('pcs') || h.includes('crt'));
+      const rateIdx = headers.findIndex(h => h.includes('retailer rate') || h.includes('retailer rate/pc'));
+      const mrpIdx  = headers.findIndex(h => h.includes('mrp'));
+      const margIdx = headers.findIndex(h => h.includes('retailer') && h.includes('margin'));
+
+      if ([catIdx, prodIdx, mrpIdx, rateIdx].some(i => i === -1)) {
+        statusDiv.className = 'upload-status error';
+        statusDiv.textContent = '❌ Missing required columns. Please check: Material Group, Product, MRP to Print, Retailer rate/Pc.';
+        return;
+      }
+
+      const newProducts = [];
+      for (let i = headerRow + 1; i < raw.length; i++) {
+        const row = raw[i];
+        if (!row || !row[prodIdx] || !row[mrpIdx]) continue;
+        const mrp  = parseFloat(row[mrpIdx]) || 0;
+        const rate = parseFloat(row[rateIdx]) || 0;
+        const margin = margIdx !== -1 ? (parseFloat(row[margIdx]) || (mrp - rate)) : (mrp - rate);
+        newProducts.push({
+          id: newProducts.length + 1,
+          category: String(row[catIdx] || 'Other').replace(/\n/g, ' ').trim(),
+          product:  String(row[prodIdx] || '').replace(/\n/g, ' ').trim(),
+          pcs_crt:  pcsIdx !== -1 ? (parseInt(row[pcsIdx]) || 1) : 1,
+          retailer_rate: Math.round(rate * 100) / 100,
+          mrp:   Math.round(mrp * 100) / 100,
+          retailer_margin: Math.round(margin * 100) / 100,
+          margin_pct: mrp > 0 ? Math.round((margin / mrp) * 1000) / 10 : 0,
+          pack_size: ''
+        });
+      }
+
+      if (!newProducts.length) {
+        statusDiv.className = 'upload-status error';
+        statusDiv.textContent = '❌ No valid product rows found.';
+        return;
+      }
+
+      PRODUCTS = newProducts;
+      document.getElementById('totalBadge').textContent = `${newProducts.length} Products`;
+      const saved = saveToStorage(newProducts, file.name);
+      updateBannerUI({ filename: file.name, updatedAt: new Date().toISOString() }, false);
+      renderHome();
+      statusDiv.className = 'upload-status success';
+      const saveNote = saved ? ' Data saved — will persist after browser close.' : '';
+      statusDiv.textContent = `✅ Successfully loaded ${newProducts.length} products from "${file.name}".${saveNote}`;
+    } catch(err) {
+      statusDiv.className = 'upload-status error';
+      statusDiv.textContent = '❌ Error reading file: ' + err.message;
+    }
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+// ─── LOGO EMBED ───────────────────────────────────────────────────────────────
+// Embed the uploaded Amul logo as base64
+(function embedLogo() {
+  // The actual Amul logo from the uploaded image will be set here
+  // For now we use a high-quality SVG representation
+  const logoEl = document.getElementById('headerLogo');
+  // We'll try to set it from any window-level variable, otherwise keep SVG fallback
+})();
+
+// ─── HEADER DATE ─────────────────────────────────────────────────────────────
+(function setDate() {
+  const now = new Date();
+  const opts = { day: 'numeric', month: 'short', year: 'numeric' };
+  document.getElementById('headerDate').innerHTML =
+    `<div style="font-size:10px;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.06em;">Updated</div>
+     <div style="font-size:12px;color:white;font-weight:600;">${now.toLocaleDateString('en-IN', opts)}</div>`;
+})();
+
+// ─── UTILS ────────────────────────────────────────────────────────────────────
+function escapeHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+// ─── PERSISTENCE (localStorage) ──────────────────────────────────────────────
+const DB_KEY      = 'gcmmf_products_v1';
+const DB_META_KEY = 'gcmmf_meta_v1';
+
+function saveToStorage(products, filename) {
+  try {
+    const meta = { filename: filename, updatedAt: new Date().toISOString() };
+    localStorage.setItem(DB_KEY,      JSON.stringify(products));
+    localStorage.setItem(DB_META_KEY, JSON.stringify(meta));
+    return true;
+  } catch(e) {
+    console.warn('localStorage save failed:', e);
+    return false;
+  }
+}
+
+function loadFromStorage() {
+  try {
+    const raw  = localStorage.getItem(DB_KEY);
+    const meta = localStorage.getItem(DB_META_KEY);
+    if (!raw) return null;
+    return { products: JSON.parse(raw), meta: meta ? JSON.parse(meta) : null };
+  } catch(e) {
+    return null;
+  }
+}
+
+function updateBannerUI(meta, isDefault) {
+  const el = document.getElementById('updateBanner');
+  if (!el) return;
+  if (isDefault) {
+    el.className = 'update-banner default-data';
+    el.innerHTML = '<span class="upd-label">📦 Default Data</span> <span class="upd-time">Original price list loaded — upload a new Excel file below to update</span>';
+  } else {
+    const dt  = new Date(meta.updatedAt);
+    const day = dt.toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' });
+    const tim = dt.toLocaleTimeString('en-IN', { hour:'2-digit', minute:'2-digit' });
+    el.className = 'update-banner';
+    el.innerHTML = `<span class="upd-label">✅ Data Updated</span>
+      <span class="upd-time">Last updated: <strong>${day} at ${tim}</strong></span>
+      <span class="upd-file">📂 ${escapeHtml(meta.filename || 'Excel file')}</span>`;
+  }
+}
+
+// ─── INIT ─────────────────────────────────────────────────────────────────────
+(function init() {
+  const saved = loadFromStorage();
+  if (saved && saved.products && saved.products.length > 0) {
+    PRODUCTS = saved.products;
+    document.getElementById('totalBadge').textContent = PRODUCTS.length + ' Products';
+    updateBannerUI(saved.meta, false);
+  } else {
+    updateBannerUI(null, true);
+  }
+  renderHome();
+})();
+</script>
+</body>
+</html>
